@@ -25,7 +25,7 @@ The neat things is that Atom, Node.js, Bower, Grunt, and Less are all written in
 
 ## Learn
 
-- [ ] Learn [Command Prompt](http://dosprompt.info/) for Windows or [Command Line](http://www.codecademy.com/blog/72-getting-comfortable-in-the-terminal-linux) for MacOSX/Linux
+- [ ] Learn [Command Prompt](http://dosprompt.info/) for Windows or [Command Line](http://www.codecademy.com/en/learn/learn-the-command-line) for MacOSX/Linux
 - [ ] Learn [github](https://try.github.io/)
 - [ ] Learn [Javascript](www.codecademy.com/en/tracks/javascript)
 - [ ] Read up on and learn the [Bootstrap CSS structure](http://getbootstrap.com/css/).

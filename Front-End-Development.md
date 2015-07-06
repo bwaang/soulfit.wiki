@@ -14,9 +14,11 @@ In order to start development you'll need to be able to set up a couple of thing
   - [ ] [Atom](https://atom.io/) is new one built on javascript that just came out (June 2015)
   - [ ] [Sublime Text](http://www.sublimetext.com/) is another good editor
 - [ ] Install [Node.js](https://nodejs.org/download/), a cross-platform runtime environment, that comes with Node Package Manager aka [npm](https://www.npmjs.com/)
+- [ ] Navigate to the folder of the project `cd soulfit`
   - [ ] Install [bower](http://bower.io/) using `npm install -g bower`
-  - [ ] Install [grunt](http://gruntjs.com/) using `npm install -g grunt`
+  - [ ] Install [grunt](http://gruntjs.com/) using `npm install -g grunt-cli`
   - [ ] Install all the bower packages in the project using `bower install`
+  - [ ] Install all the npm dependencies `npm install`
   - [ ] Install [Less](http://lesscss.org/) using `npm install -g less`
 
 The neat things is that Atom, Node.js, Bower, Grunt, and Less are all written in Javascript, so all the different modules you only need one language to maintain all of them.

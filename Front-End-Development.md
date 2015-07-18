@@ -13,6 +13,7 @@ In order to start development you'll need to be able to set up a couple of thing
 - [ ] Read up on and learn the [Bootstrap CSS structure](http://getbootstrap.com/css/).
 - [ ] Read some documentation about [Less](http://lesscss.org/), and the less compiler
 - [ ] Go over some of the built-in [Bootstrap components](http://getbootstrap.com/components/)
+- [ ] Read about [Chartist](www.smashingmagazine.com/2014/12/16/chartist-js-open-source-library-responsive-charts/) a Javascript Charting API
 
 ## Create
 
